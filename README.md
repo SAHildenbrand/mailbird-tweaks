@@ -5,13 +5,7 @@ A small add-on for **Mailbird 4 on Windows** that makes the inbox easier to scan
 It doesn't change any Mailbird files. You start Mailbird from a different shortcut, and you can undo every change from one settings file.
 
 <p align="center">
-  <a href="https://buymeacoffee.com/sahildenbrand">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/images/buy-me-a-coffee-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="docs/images/buy-me-a-coffee-light.png">
-      <img src="docs/images/buy-me-a-coffee-light.png" alt="Buy me a coffee" height="28">
-    </picture>
-  </a>
+  <a href="https://buymeacoffee.com/sahildenbrand"><img src="docs/images/buy-me-a-coffee.png" alt="Buy me a coffee" height="28"></a>
   <br>
   <sub>Free to use. If it made your inbox nicer, a coffee is appreciated.</sub>
 </p>

@@ -1,0 +1,16 @@
+# build output
+bin/
+obj/
+artifacts/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# troubleshooting output
+*.log
+log.txt
+tree.txt

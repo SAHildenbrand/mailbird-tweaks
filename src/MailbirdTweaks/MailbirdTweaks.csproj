@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MailbirdTweaks</AssemblyName>
+    <RootNamespace>MailbirdTweaks</RootNamespace>
+    <Version>0.2.0</Version>
+    <Product>MailbirdTweaks</Product>
+    <Description>Startup-hook add-on that restyles Mailbird 4's message list and reading pane.</Description>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+
+    <!-- Builds against the Avalonia assemblies shipped inside Mailbird, so versions always match.
+         Override with:  dotnet build -p:MailbirdDir="C:\path\to\MailbirdForWindows\current" -->
+    <MailbirdDir Condition="'$(MailbirdDir)' == ''">$(LOCALAPPDATA)\MailbirdForWindows\current</MailbirdDir>
+  </PropertyGroup>
+
+  <Target Name="CheckMailbirdDir" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(MailbirdDir)/Avalonia.Base.dll')"
+           Text="Mailbird's Avalonia assemblies weren't found in '$(MailbirdDir)'. Install Mailbird 4, or pass -p:MailbirdDir=&lt;folder containing Avalonia.Base.dll&gt;." />
+  </Target>
+
+  <ItemGroup>
+    <!-- Private=false: never copy these next to our DLL; at runtime Mailbird's own copies are used. -->
+    <Reference Include="Avalonia.Base"><HintPath>$(MailbirdDir)/Avalonia.Base.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Avalonia.Controls"><HintPath>$(MailbirdDir)/Avalonia.Controls.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Avalonia.Controls.DataGrid"><HintPath>$(MailbirdDir)/Avalonia.Controls.DataGrid.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+</Project>

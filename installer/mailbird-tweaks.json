@@ -1,0 +1,67 @@
+{
+  // MailbirdTweaks settings.
+  // Edit and save while Mailbird is running - changes apply within about a second.
+  // Colours: "#RRGGBB" or "#AARRGGBB". Set any value to null to keep Mailbird's own look for that part.
+  "Enabled": true,                       // false = do nothing at all (takes effect next start)
+
+  // Colours used while Mailbird is in Dark mode
+  "Dark": {
+    "ListBackground":        "#1C1D21",  // message list background
+    "RowSeparator":          "#33363D",  // line between conversations
+    "RowSeparatorWidth":     1,
+    "UnreadRowBackground":   "#1F3250",  // tint on unread conversations
+    "UnreadRowForeground":   null,       // text colour on unread conversations
+    "ReadingPaneBackground": "#2A2C32",  // area behind the toolbar and subject
+    "PaneDivider":           "#50545E",  // line between the list and the reading pane
+    "PaneDividerSize":       3
+  },
+
+  // Colours used while Mailbird is in Light mode
+  "Light": {
+    "ListBackground":        "#FFFFFF",
+    "RowSeparator":          "#E2E4E8",
+    "RowSeparatorWidth":     1,
+    "UnreadRowBackground":   "#E6F0FF",
+    "UnreadRowForeground":   null,
+    "ReadingPaneBackground": "#F3F4F6",
+    "PaneDivider":           "#C5C9D0",
+    "PaneDividerSize":       3
+  },
+
+  // Reading pane layout
+  "ReadingColumnFullWidth": true,        // false = Mailbird's centred ~1000px column
+  "ReadingColumnMargin":    "12,0,12,0", // left,top,right,bottom around the message column; null = Mailbird's
+  "ReadingPaneMargin":      "0,0,0,0",   // Mailbird leaves a 60px gap above the pane; null = keep it
+  "MessageHeaderLeftMargin": 16,         // indent of the sender line (icon, name) to line up with the email; null = none
+
+  // Plain-text emails in the viewer (CSS injected into Mailbird's embedded browser)
+  "PlainTextEmails": {
+    "Enabled":            true,
+    "Padding":            "16px 24px", // CSS padding, Light and Dark mode; null = Mailbird's (12px 0)
+    "LeftMargin":         "16px",      // space left of the email, matching the scrollbar gap on the right; null = none
+    "DarkModeBackground": "#FFFFFF",   // Dark mode card colour; null = Mailbird's dark plain-text look
+    "DarkModeText":       "#3E3F43",
+    "DarkModeLink":       "#1A5FD6",
+    "DarkModeQuoteText":  "#6B6C73",
+    "CornerRadius":       4
+  },
+
+  // Space left of HTML emails' white box, matching the scrollbar gap on the right. null = none
+  "HtmlEmailLeftMargin": "16px",
+
+  // Extra CSS injected into the email viewer page (advanced). null = none.
+  "ExtraViewerCss": null,
+
+  // Mailbird element names this targets. Only change if a Mailbird update renames them.
+  "ReadingPaneName":    "MessagesPane",
+  "ReadingColumnNames": [ "MessageListView", "MultiSelectedConversationView" ],
+  "ListGridType":       "ConversationDataGrid",
+  "RowPanelType":       "SwipeControl",
+  "RowPanelName":       "ConversationTemplateRoot",
+  "DividerNames":       [ "HorizontalSplitter", "VerticalSplitter" ],
+  "EmbeddedHostType":   "CustomEmbeddableControlRootHost",
+
+  // Troubleshooting (both off by default)
+  "Logging": false,                      // true = write a log to log.txt in this folder
+  "DumpVisualTree": false                // true = write Mailbird's window layout to tree.txt
+}

@@ -5,9 +5,9 @@ A small add-on for **Mailbird 4 on Windows** that makes the inbox easier to scan
 It doesn't change any Mailbird files. You start Mailbird from a different shortcut, and you can undo every change from one settings file.
 
 <p align="center">
-  <a href="https://buymeacoffee.com/sahildenbrand"><img src="docs/images/buy-me-a-coffee.png" alt="Buy me a coffee" height="54"></a>
+  <a href="https://buymeacoffee.com/sahildenbrand"><img src="docs/images/buy-me-a-coffee.png" alt="Buy me a coffee" height="28"></a>
   <br>
-  <sub>☕ <b>Enjoying MailbirdTweaks?</b> It's free and always will be. If it made your inbox a little nicer, a coffee keeps the tweaks coming.</sub>
+  <sub>Free to use. If it made your inbox nicer, a coffee is appreciated.</sub>
 </p>
 
 ![Mailbird with MailbirdTweaks: tinted unread rows, a clear divider, and a plain-text email on a white card](docs/images/overview.png)
